@@ -10,7 +10,7 @@ color: #7B241C;
 padding-bottom: 10px;
 }
 
-.stavba {
+.stavba {text-align: center;} {
 background-color: #FFFFFF;
 border: 1px solid #7B241C;
 border-radius: 8px;
@@ -19,12 +19,12 @@ margin-bottom: 20px;
 box-shadow: 0 2px 4px rgba(0,0,0,0.1);
 }
 
-.stavba h2 {
+.stavba h2 {text-align: center;} {
 color: #7B241C;
 margin-top: 0;
 }
 
-.lokacija {
+.lokacija {text-align: center;} {
 background-color: #deb1ad;
 padding: 10px;
 border-left: 4px solid #7B241C;
