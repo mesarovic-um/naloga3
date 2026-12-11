@@ -6,14 +6,13 @@ max-width: 900px;
 }
 
 h1 {
-color: #003366;
-border-bottom: 3px solid #003366;
+color: #7B241C;
 padding-bottom: 10px;
 }
 
 .stavba {
 background-color: white;
-border: 1px solid #ccc;
+border: 1px solid #7B241C;
 border-radius: 8px;
 padding: 20px;
 margin-bottom: 20px;
@@ -21,14 +20,14 @@ box-shadow: 0 2px 4px rgba(0,0,0,0.1);
 }
 
 .stavba h2 {
-color: #0066cc;
+color: #7B241C;
 margin-top: 0;
 }
 
 .lokacija {
 background-color: #f0f8ff;
 padding: 10px;
-border-left: 4px solid #0066cc;
+border-left: 4px solid #7B241C;
 margin: 10px 0;
 }
 
