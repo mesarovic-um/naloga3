@@ -19,12 +19,12 @@ margin-bottom: 20px;
 box-shadow: 0 2px 4px rgba(0,0,0,0.1);
 }
 
-.stavba h2 {text-align: center;} {
+.stavba h2 {
 color: #7B241C;
 margin-top: 0;
 }
 
-.lokacija {text-align: center;} {
+.lokacija {
 background-color: #deb1ad;
 padding: 10px;
 border-left: 4px solid #7B241C;
